@@ -1,52 +1,87 @@
 /* =========================================================
-   GLOBAL THEME
+   THEME A: ATHLETIC NEON DARK (OBSIDIAN + ELECTRIC LIME)
 ========================================================= */
 
 .stApp {
-  background-color: #0A0D14;
-  color: #fff;
+  background-color: #080A0F;
+  color: #F8FAFC;
+  background-image: radial-gradient(circle at 15% 0%, rgba(198, 255, 0, 0.06), transparent 35%);
 }
 
 [data-testid="stSidebar"] {
-  background-color: #111520;
+  background-color: #0E1118;
+  border-right: 1px solid rgba(198, 255, 0, 0.15);
 }
 
-/* =========================================================
-   TYPOGRAPHY (SCOPED – safer)
-========================================================= */
-
+/* TYPOGRAPHY (ICON SAFE) */
 .block-container,
-.block-container * {
+.block-container p,
+.block-container li,
+.block-container label,
+.block-container h1,
+.block-container h2,
+.block-container h3,
+.block-container h4,
+.block-container h5,
+.block-container h6,
+.block-container span:not([data-testid="stIconMaterial"]),
+.block-container input,
+.block-container textarea,
+.block-container button,
+.block-container code {
   font-family: 'AdobeClean', sans-serif !important;
 }
 
-/* =========================================================
-   LAYOUT
-========================================================= */
-
-.block-container {
-  padding: 50px 3rem !important;
-  max-width: 750px !important;
+span[data-testid="stIconMaterial"],
+[data-testid="stIconMaterial"],
+.material-symbols-rounded {
+  font-family: 'Material Symbols Rounded' !important;
 }
 
-/* =========================================================
-   BUTTONS
-========================================================= */
+/* LAYOUT */
+.block-container {
+  padding: 45px 3rem 60px 3rem !important;
+  max-width: 920px !important;
+}
 
+/* HEADINGS */
+.block-container h1 {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.block-container h2,
+.block-container h3 {
+  color: #C6FF00 !important;
+  font-weight: 600 !important;
+}
+
+/* BUTTONS */
 button,
 .stButton button,
 .stDownloadButton button,
-.MuiBox-root button {
-  background-color: #181D2A !important;
-  border: 1px solid rgba(255, 255, 255, 0.08) !important;
-  border-radius: 0 !important;
+.MuiBox-root button,
+[data-testid="stBaseButton-secondaryFormSubmit"] {
+  background-color: #C6FF00 !important;
+  color: #080A0F !important;
+  border: 1px solid #C6FF00 !important;
+  border-radius: 4px !important;
   font-family: 'AdobeClean', sans-serif !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+  transition: transform 0.12s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-/* =========================================================
-   INPUTS & TEXT ELEMENTS
-========================================================= */
+button:hover,
+.stButton button:hover,
+.stDownloadButton button:hover {
+  background-color: #D9FF4D !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 18px rgba(198, 255, 0, 0.22) !important;
+}
 
+/* INPUTS & SELECTS */
 input,
 textarea,
 p,
@@ -56,45 +91,61 @@ code,
 [data-baseweb="select"] > div,
 [data-baseweb="popover"] ul,
 [data-baseweb="menu"] {
-  border-radius: 0 !important;
+  border-radius: 4px !important;
   font-family: 'AdobeClean', sans-serif !important;
 }
 
-/* =========================================================
-   METRICS
-========================================================= */
-
-[data-testid="stMetric"] {
-  background-color: #181D2A;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 1rem 1.2rem;
-  border-radius: 0;
+input,
+textarea,
+[data-baseweb="select"] > div {
+  background-color: #121722 !important;
+  color: #F8FAFC !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
 }
 
-[data-testid="stMetric"] div {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+input:focus,
+textarea:focus,
+[data-baseweb="select"] > div:focus-within {
+  border-color: #C6FF00 !important;
+  box-shadow: 0 0 0 2px rgba(198, 255, 0, 0.18) !important;
+}
+
+[data-baseweb="popover"],
+[data-baseweb="menu"],
+div[role="menu"],
+div[role="menuitem"] {
+  background-color: #121722 !important;
+  color: #F8FAFC !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 4px !important;
+}
+
+/* METRICS / KPI CARDS */
+[data-testid="stMetric"] {
+  background-color: #11151F;
+  border: 1px solid rgba(198, 255, 0, 0.18);
+  border-left: 3px solid #C6FF00;
+  padding: 1rem 1.2rem;
+  border-radius: 4px;
 }
 
 [data-testid="stMetricValue"] {
-  font-size: 1.5rem !important;
-  font-weight: 400 !important;
+  font-size: 1.7rem !important;
+  font-weight: 700 !important;
+  color: #C6FF00 !important;
+  line-height: 1.15 !important;
 }
 
-[data-testid="stMetricLabel"] {
-  font-size: 15px !important;
-  opacity: 0.6;
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] p {
+  font-size: 13px !important;
+  opacity: 0.75;
+  color: #E2E8F0 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
-[data-testid="stMetric"] div label p {
-  font-size: 16px !important;
-}
-
-/* =========================================================
-   CONTAINERS / CARDS
-========================================================= */
-
+/* CONTAINERS / CARDS */
 .stContainer,
 .stExpander,
 .stTabs,
@@ -121,25 +172,28 @@ code,
 [data-baseweb="menu"],
 div[role="menu"],
 div[role="menuitem"] {
-  border-radius: 0 !important;
+  border-radius: 4px !important;
   font-family: 'AdobeClean', sans-serif !important;
 }
 
-/* =========================================================
-   DATAFRAME FIX
-========================================================= */
+[data-testid="stExpander"] {
+  background-color: #11151F;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+}
 
+/* DATAFRAME / TABLES */
 .stDataFrame,
 .stDataFrame div,
-.stDataFrameGlideDataEditor {
-  border-radius: 0 !important;
+.stDataFrameGlideDataEditor,
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+  border-radius: 4px !important;
   font-family: 'AdobeClean', sans-serif !important;
+  border: 1px solid rgba(198, 255, 0, 0.18) !important;
+  background-color: #0E1118 !important;
 }
 
-/* =========================================================
-   INTERACTIVE ELEMENTS
-========================================================= */
-
+/* INTERACTIVE ELEMENTS */
 .stTextInput,
 .stTextArea,
 .stNumberInput,
@@ -157,25 +211,44 @@ div[role="menuitem"] {
 [data-testid="stButton"] button,
 [data-testid="stBaseButton-secondaryFormSubmit"],
 [data-testid="stStatusWidget"] {
-  border-radius: 0 !important;
+  border-radius: 4px !important;
   font-family: 'AdobeClean', sans-serif !important;
 }
 
-/* =========================================================
-   MARKDOWN
-========================================================= */
+/* WEBRTC / VIDEO */
+video,
+[data-testid="stVideo"],
+[data-testid="stCameraInput"] video,
+iframe[title*="streamlit_webrtc"],
+iframe[title*="webrtc"],
+iframe[src*="webrtc"] {
+  border: 1px solid rgba(198, 255, 0, 0.28) !important;
+  border-radius: 4px !important;
+  background-color: #000000 !important;
+}
 
+/* MARKDOWN & CAPTIONS */
 [data-testid="stMarkdownContainer"] strong {
   font-family: 'AdobeClean', sans-serif !important;
+  color: #C6FF00 !important;
 }
 
-/* =========================================================
-   FORM
-========================================================= */
+[data-testid="stCaptionContainer"] p {
+  color: rgba(248, 250, 252, 0.62) !important;
+}
 
-.stForm {
+/* FORM */
+.stForm,
+[data-testid="stForm"] {
   margin-top: 2rem !important;
   padding: 1.5rem 1rem !important;
-  background-color: #181D2A !important;
-  color: #fff;
+  background-color: #11151F !important;
+  color: #F8FAFC !important;
+  border: 1px solid rgba(198, 255, 0, 0.18) !important;
 }
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #080A0F; }
+::-webkit-scrollbar-thumb { background: #263040; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #C6FF00; }
