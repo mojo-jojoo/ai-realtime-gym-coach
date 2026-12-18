@@ -2,6 +2,8 @@
 
 Real-time fitness coaching system using computer vision pose detection, LLM-based form feedback, and voice synthesis. 
 
+<img width="6004" height="5292" alt="mojo-jojoo-ai-realtime-gym-coach-diagram" src="https://github.com/user-attachments/assets/9d2c85cf-8057-4cab-8882-d104a4a04f0f" />
+
 Currently in **Phase 1 (Baseline Prototype)** — built to validate end-to-end pose tracking, rep/set counting, and voice feedback before migrating to a production stack.
 
 ## Current Stack (Phase 1 Baseline)
