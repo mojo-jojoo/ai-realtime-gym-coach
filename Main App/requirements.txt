@@ -1,0 +1,30 @@
+# Core UI & Realtime
+streamlit==1.54.0
+streamlit-webrtc==0.64.5
+
+# Vision / Pose Detection
+mediapipe==0.10.15
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+protobuf==4.25.9
+
+# Data & Audio
+pandas==2.2.3
+gtts==2.5.3
+sounddevice==0.5.6
+
+# LLM
+groq>=0.12.0
+
+# Config
+python-dotenv==1.2.2
+
+# Streamlit-WebRTC / Streamlit ke indirect dependencies
+pyarrow<26
+aiortc>=1.14.0
+av>=15.1.0
+aioice>=0.10.1
+packaging>=20.0
+pillow
+click>=7.1,<8.2
+requests>=2.27,<3
